@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subs Trackk – Manage gyms, coaching centres, and study libraries in one app</title>
+<meta name="description" content="Manage gyms, coaching centres, and study libraries in one app. Track members, fees, renewals and seats from your phone. Get Subs Trackk on Google Play.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Subs Trackk – Manage gyms, coaching centres, and study libraries in one app">
+<meta property="og:description" content="Members, fees, renewals and seats, all from your phone. Get it on Google Play.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#0066ff;--bl:#3d8bff;--bd:#242424;--mut:#a8a8a8;--card:#0c0c0c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#000;color:#fff;font:16px/1.65 Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.brand,.sbtn b{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.kick{color:var(--bl);font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin:0 0 14px}
+h2{font-size:clamp(1.9rem,4.5vw,3rem)}.lead{color:var(--mut);font-size:1.08rem;max-width:620px;margin:14px 0 0}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);border-bottom:1px solid #151515}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;text-decoration:none}
+.brand img{width:38px;height:38px;border-radius:10px}
+.nav nav{display:flex;align-items:center;gap:28px}.nav nav a{color:var(--mut);text-decoration:none;font-size:15px}.nav nav a:hover{color:#fff}
+.pill{background:var(--blue);color:#fff!important;padding:9px 20px;border-radius:999px;font-weight:600}
+/* hero */
+.hero{padding:48px 0 72px}.hgrid{display:grid;gap:48px;align-items:center}
+h1{font-size:clamp(2.5rem,7vw,4.6rem)}mark{background:var(--blue);color:#fff;padding:0 .18em .04em;border-radius:.2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hero .lead{font-size:1.15rem}.note{color:var(--mut);font-size:14px;margin:18px 0 0}
+.store{display:flex;gap:16px;flex-wrap:wrap;margin-top:30px}
+.sbtn{position:relative;display:flex;align-items:center;gap:12px;min-width:216px;padding:11px 22px;border:1.5px solid #a6a6a6;border-radius:14px;background:#000;color:#fff;text-decoration:none;transition:transform .15s,border-color .15s}
+a.sbtn:hover{transform:translateY(-2px);border-color:#fff}
+.sbtn svg{height:34px;width:auto;flex:none}.sbtn small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#d8d8d8;line-height:1.3}.sbtn b{font-size:23px;font-weight:600}
+.sbtn.soon{cursor:not-allowed}.sbtn.soon>*:not(i){opacity:.55}
+.sbtn i{position:absolute;top:-11px;right:-6px;background:var(--blue);font:600 11px Inter,sans-serif;font-style:normal;padding:4px 10px;border-radius:999px;letter-spacing:.1em;text-transform:uppercase}
+/* phone */
+.pw{display:flex;justify-content:center;position:relative}
+.phone{width:min(300px,78vw);border:10px solid #1b1b1b;border-radius:42px;background:#000;box-shadow:0 0 0 1px #2b2b2b,0 30px 80px rgba(0,102,255,.22);overflow:hidden}.phone img,.sf img{display:block;width:100%;height:auto}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.ph b{font:700 19px 'Space Grotesk',sans-serif}.ph span{font-size:11px;color:var(--mut)}
+.row{display:flex;align-items:center;gap:10px;background:#111;border:1px solid #1f1f1f;border-radius:14px;padding:10px;margin-bottom:10px}
+.av{width:36px;height:36px;border-radius:50%;background:#fff;color:#000;font:700 13px/36px 'Space Grotesk',sans-serif;text-align:center;flex:none}
+.row div{flex:1;min-width:0;font-size:13px;line-height:1.3}.row div small{display:block;color:var(--mut);font-size:11px}
+.tag{font-size:10px;font-weight:600;padding:3px 8px;border-radius:999px;border:1px solid var(--blue);color:var(--bl);white-space:nowrap}.tag.d{border-color:#ff5a5a;color:#ff8a8a}
+.bar{margin-top:14px;background:var(--blue);border-radius:14px;padding:12px 14px;font:700 16px 'Space Grotesk',sans-serif}.bar small{display:block;font:500 11px Inter,sans-serif;opacity:.9}
+.float{position:absolute;right:max(0px,calc(50% - 250px));bottom:8%;background:#fff;color:#000;border-radius:16px;padding:12px 16px;font-size:13px;line-height:1.3;box-shadow:0 14px 40px rgba(0,0,0,.6)}.float b{display:block;font:700 18px 'Space Grotesk',sans-serif;color:var(--blue)}
+/* grids */
+.grid{display:grid;gap:18px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:26px}
+.card h3{font-size:1.25rem;margin:10px 0 8px}.card p{margin:0;color:var(--mut);font-size:.98rem}.num{color:var(--bl);font:700 14px 'Space Grotesk',sans-serif;letter-spacing:.1em}
+.who .card{border-color:#1c3a73;background:linear-gradient(180deg,#07101f,#0c0c0c)}
+/* pricing */
+.price{max-width:520px;margin:40px auto 0;text-align:center;border:2px solid var(--blue);border-radius:28px;padding:36px 28px;background:var(--card)}
+.was{display:inline-block;font:700 28px 'Space Grotesk',sans-serif;color:#ff8a8a;text-decoration:line-through;text-decoration-color:#ff2d2d;text-decoration-thickness:3px}
+.now{font:700 clamp(3.6rem,13vw,5.6rem)/1 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:6px 0}
+.mo{display:inline-block;background:var(--blue);border-radius:999px;padding:6px 18px;font-weight:600}
+.price p{color:var(--mut);margin:16px 0 0;font-size:.95rem}.price .store{justify-content:center}
+.cta{text-align:center;background:linear-gradient(180deg,#000,#07101f);border-top:1px solid #11203d}.cta .store{justify-content:center}
+footer{border-top:1px solid #151515;padding:34px 0;color:var(--mut);font-size:14px}
+.fin{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}.fin nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.fin a{text-decoration:none}.fin a:hover{color:#fff}.ig{display:inline-flex;align-items:center;gap:8px}.ig svg{width:20px;height:20px}
+@media(min-width:900px){.hero{padding:76px 0 84px}}
+@media(max-width:640px){.nav nav a:not(.pill){display:none}section{padding:56px 0}.sbtn{flex:1 1 100%}.float{right:0;bottom:4%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.badge{display:inline-block;background:#fff;color:#000;font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.now small{font-size:.26em;letter-spacing:0;font-weight:500}.now i{font-style:normal}.fine{font-size:.85rem!important;opacity:.85}.mail{color:#fff;font-weight:600}
+
+.sf{border:8px solid #1b1b1b;border-radius:30px;overflow:hidden;background:#000;box-shadow:0 0 0 1px #2b2b2b,0 20px 50px rgba(0,102,255,.14)}
+.cats{display:grid;gap:20px;margin-top:40px;grid-template-columns:1fr}
+.cat{background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:22px 16px 20px}
+.cat h3{font-size:1.4rem}.cat .sub{color:var(--mut);font-size:.95rem;margin:4px 0 18px}
+.cshots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;align-items:start}.cshots figure{margin:0;min-width:0}
+.cshots a{display:block;text-decoration:none}.cshots .sf{border-width:4px;border-radius:14px}
+.cshots figcaption{margin-top:9px;text-align:center;color:#fff;font:600 .78rem/1.25 'Space Grotesk',Inter,sans-serif}
+@media(min-width:900px){.cats{grid-template-columns:1fr 1fr;gap:24px}.cat{padding:28px 24px 26px}.cshots{gap:16px}.cshots .sf{border-width:6px;border-radius:20px}.cshots figcaption{font-size:.95rem}}
+@media(min-width:420px){.cat{padding:24px 20px 22px}.cshots{gap:14px}}
+.hero .wrap{max-width:900px;text-align:center}.hero .store{justify-content:center}.hero .lead{margin-inline:auto}.hero h1{font-size:clamp(2.4rem,6.4vw,4.4rem)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><img src="assets/logo-192.png" alt="Subs Trackk logo" width="38" height="38">Subs Trackk</a>
+<nav><a href="#app">The app</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a class="pill" href="#download">Get the app</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hgrid">
+<div>
+<p class="kick">Made in India for business owners</p>
+<h1>Manage gyms, coaching centres, and study libraries <mark>in one app.</mark></h1>
+<p class="lead">Track members, fees, renewals and seats from your phone. No more paperwork, no more chasing the register.</p>
+<div class="store" id="download">
+<a class="sbtn" href="https://play.google.com/store/apps/details?id=com.andromedaastronomers.subs_trackk" aria-label="Get it on Google Play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 283" aria-hidden="true" focusable="false"><path fill="#ea4335" d="M119.553 134.916L1.06 259.061a32.14 32.14 0 0 0 47.062 19.071l133.327-75.934z"/><path fill="#fbbc04" d="M239.37 113.814L181.715 80.79l-64.898 56.95l65.162 64.28l57.216-32.67a31.345 31.345 0 0 0 0-55.537z"/><path fill="#4285f4" d="M1.06 23.487A30.6 30.6 0 0 0 0 31.61v219.327a32.3 32.3 0 0 0 1.06 8.124l122.555-120.966z"/><path fill="#34a853" d="m120.436 141.274l61.278-60.483L48.564 4.503A32.85 32.85 0 0 0 32.051 0C17.644-.028 4.978 9.534 1.06 23.399z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+<div class="sbtn soon" role="link" aria-disabled="true" aria-label="Get it on the App Store – coming soon"><svg fill="#fff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 315" aria-hidden="true" focusable="false"><path d="M213.803 167.03c.442 47.58 41.74 63.413 42.197 63.615c-.35 1.116-6.599 22.563-21.757 44.716c-13.104 19.153-26.705 38.235-48.13 38.63c-21.05.388-27.82-12.483-51.888-12.483c-24.061 0-31.582 12.088-51.51 12.871c-20.68.783-36.428-20.71-49.64-39.793c-27-39.033-47.633-110.3-19.928-158.406c13.763-23.89 38.36-39.017 65.056-39.405c20.307-.387 39.475 13.662 51.889 13.662c12.406 0 35.699-16.895 60.186-14.414c10.25.427 39.026 4.14 57.503 31.186c-1.49.923-34.335 20.044-33.978 59.822M174.24 50.199c10.98-13.29 18.369-31.79 16.353-50.199c-15.826.636-34.962 10.546-46.314 23.828c-10.173 11.763-19.082 30.589-16.678 48.633c17.64 1.365 35.66-8.964 46.64-22.262"/></svg><span><small>Get it on</small><b>App Store</b></span><i>Coming soon</i></div>
+</div>
+<p class="note">Offer price <span data-p="offer">₹999</span> / <span data-p="period">1 year</span> · Start with a 1-month free trial</p>
+</div>
+</div></section>
+
+<section id="app" style="border-top:1px solid #151515"><div class="wrap">
+<p class="kick">See the app</p><h2>Built for gyms and study libraries</h2>
+<p class="lead">Real screens from Subs Trackk. Tap any screen to see it larger.</p>
+<div class="cats">
+<div class="cat"><h3>For gyms</h3><p class="sub">Members, payments and reminders</p>
+<div class="cshots">
+<figure><a href="assets/screens/gym-members.jpg" target="_blank" rel="noopener" aria-label="Open larger: Gym members list with search, filters and payment receipt button"><div class="sf"><img src="assets/screens/gym-members.jpg" alt="Gym members list with search, filters and payment receipt button" width="600" height="1120" loading="lazy"></div></a><figcaption>Members</figcaption></figure>
+<figure><a href="assets/screens/gym-reminders.jpg" target="_blank" rel="noopener" aria-label="Open larger: Payment reminder settings with UPI details and member rates"><div class="sf"><img src="assets/screens/gym-reminders.jpg" alt="Payment reminder settings with UPI details and member rates" width="600" height="1120" loading="lazy"></div></a><figcaption>Reminders</figcaption></figure>
+<figure><a href="assets/screens/gym-stats.jpg" target="_blank" rel="noopener" aria-label="Open larger: Daily activity showing renewals and new members with amounts"><div class="sf"><img src="assets/screens/gym-stats.jpg" alt="Daily activity showing renewals and new members with amounts" width="600" height="1120" loading="lazy"></div></a><figcaption>Stats</figcaption></figure>
+</div></div>
+<div class="cat"><h3>For study libraries</h3><p class="sub">Seats, shifts and student fees</p>
+<div class="cshots">
+<figure><a href="assets/screens/lib-seatmap.jpg" target="_blank" rel="noopener" aria-label="Open larger: Seats today map showing booked, lapsed and free seats by shift"><div class="sf"><img src="assets/screens/lib-seatmap.jpg" alt="Seats today map showing booked, lapsed and free seats by shift" width="600" height="1120" loading="lazy"></div></a><figcaption>Seat map</figcaption></figure>
+<figure><a href="assets/screens/lib-student.jpg" target="_blank" rel="noopener" aria-label="Open larger: Add a new student form with fee, duration and seat selection"><div class="sf"><img src="assets/screens/lib-student.jpg" alt="Add a new student form with fee, duration and seat selection" width="600" height="1120" loading="lazy"></div></a><figcaption>Add student</figcaption></figure>
+<figure><a href="assets/screens/lib-shifts.jpg" target="_blank" rel="noopener" aria-label="Open larger: Choose a seat and its shifts screen"><div class="sf"><img src="assets/screens/lib-shifts.jpg" alt="Choose a seat and its shifts screen" width="600" height="1120" loading="lazy"></div></a><figcaption>Seats &amp; shifts</figcaption></figure>
+</div></div>
+</div></div></section>
+
+<section id="features" style="border-top:1px solid #151515"><div class="wrap">
+<p class="kick">Features</p><h2>Everything you used to write in the register</h2>
+<p class="lead">From the first member to the monthly report, all in one place.</p>
+<div class="grid">
+<div class="card"><span class="num">01</span><h3>Members &amp; renewals</h3><p>Add a member with plan, amount and dates. Renew in a tap and filter by active, expired or left.</p></div>
+<div class="card"><span class="num">02</span><h3>Payments &amp; receipts</h3><p>Record cash or UPI payments and send a payment receipt on WhatsApp in one tap.</p></div>
+<div class="card"><span class="num">03</span><h3>Reminders</h3><p>Get alerts for expiring plans and send members a WhatsApp reminder with your UPI details.</p></div>
+<div class="card"><span class="num">04</span><h3>Seats &amp; shifts</h3><p>For study libraries: pick seats from a live seat map and set your own timed shifts.</p></div>
+<div class="card"><span class="num">05</span><h3>Stats</h3><p>See what you earned this month, who is expiring, and what happened on any day.</p></div>
+<div class="card"><span class="num">06</span><h3>Staff &amp; team</h3><p>Add your staff and get instant alerts when they add a member or record a payment.</p></div>
+<div class="card"><span class="num">07</span><h3>Learn inside the app</h3><p>Short 20 to 40 second videos show you how to do each task, right when you need them.</p></div>
+<div class="card"><span class="num">08</span><h3>Works offline</h3><p>Keep working without a connection. Your data syncs automatically when you’re back online.</p></div>
+</div></div></section>
+
+<section id="who" class="who" style="border-top:1px solid #151515"><div class="wrap">
+<p class="kick">Who it’s for</p><h2>Made for businesses that run on memberships</h2>
+<div class="grid">
+<div class="card"><h3>Study libraries</h3><p>Seat map, custom shifts and monthly renewals for every student.</p></div>
+<div class="card"><h3>Gyms</h3><p>Memberships, expiry alerts and WhatsApp receipts without paperwork.</p></div>
+<div class="card"><h3>Coaching centres</h3><p>Know which students have paid and who is due, before the month ends.</p></div>
+</div></div></section>
+
+<section id="pricing" style="border-top:1px solid #151515"><div class="wrap" style="text-align:center">
+<p class="kick">Pricing</p><h2>Simple pricing</h2>
+<div class="price">
+<span class="badge">Offer price</span><br>
+<span class="was" data-p="original">₹2,499</span>
+<div class="now"><span data-p="offer">₹999</span> <small>/ <i data-p="period">1 year</i></small></div>
+<span class="mo">≈ <span data-p="monthly">₹83</span> per month</span>
+<p>Start with a 1-month free trial. No payment details needed.</p>
+<p class="fine">Offer pricing. Prices may change in the future.</p>
+<div class="store">
+<a class="sbtn" href="https://play.google.com/store/apps/details?id=com.andromedaastronomers.subs_trackk" aria-label="Get it on Google Play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 283" aria-hidden="true" focusable="false"><path fill="#ea4335" d="M119.553 134.916L1.06 259.061a32.14 32.14 0 0 0 47.062 19.071l133.327-75.934z"/><path fill="#fbbc04" d="M239.37 113.814L181.715 80.79l-64.898 56.95l65.162 64.28l57.216-32.67a31.345 31.345 0 0 0 0-55.537z"/><path fill="#4285f4" d="M1.06 23.487A30.6 30.6 0 0 0 0 31.61v219.327a32.3 32.3 0 0 0 1.06 8.124l122.555-120.966z"/><path fill="#34a853" d="m120.436 141.274l61.278-60.483L48.564 4.503A32.85 32.85 0 0 0 32.051 0C17.644-.028 4.978 9.534 1.06 23.399z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+</div></div></div></section>
+
+<section class="cta"><div class="wrap">
+<h2>Ready to put the register away?</h2>
+<p class="lead" style="margin-inline:auto">Download Subs Trackk and add your first member in minutes.</p>
+<div class="store">
+<a class="sbtn" href="https://play.google.com/store/apps/details?id=com.andromedaastronomers.subs_trackk" aria-label="Get it on Google Play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 283" aria-hidden="true" focusable="false"><path fill="#ea4335" d="M119.553 134.916L1.06 259.061a32.14 32.14 0 0 0 47.062 19.071l133.327-75.934z"/><path fill="#fbbc04" d="M239.37 113.814L181.715 80.79l-64.898 56.95l65.162 64.28l57.216-32.67a31.345 31.345 0 0 0 0-55.537z"/><path fill="#4285f4" d="M1.06 23.487A30.6 30.6 0 0 0 0 31.61v219.327a32.3 32.3 0 0 0 1.06 8.124l122.555-120.966z"/><path fill="#34a853" d="m120.436 141.274l61.278-60.483L48.564 4.503A32.85 32.85 0 0 0 32.051 0C17.644-.028 4.978 9.534 1.06 23.399z"/></svg><span><small>Get it on</small><b>Google Play</b></span></a>
+<div class="sbtn soon" role="link" aria-disabled="true" aria-label="Get it on the App Store – coming soon"><svg fill="#fff" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 315" aria-hidden="true" focusable="false"><path d="M213.803 167.03c.442 47.58 41.74 63.413 42.197 63.615c-.35 1.116-6.599 22.563-21.757 44.716c-13.104 19.153-26.705 38.235-48.13 38.63c-21.05.388-27.82-12.483-51.888-12.483c-24.061 0-31.582 12.088-51.51 12.871c-20.68.783-36.428-20.71-49.64-39.793c-27-39.033-47.633-110.3-19.928-158.406c13.763-23.89 38.36-39.017 65.056-39.405c20.307-.387 39.475 13.662 51.889 13.662c12.406 0 35.699-16.895 60.186-14.414c10.25.427 39.026 4.14 57.503 31.186c-1.49.923-34.335 20.044-33.978 59.822M174.24 50.199c10.98-13.29 18.369-31.79 16.353-50.199c-15.826.636-34.962 10.546-46.314 23.828c-10.173 11.763-19.082 30.589-16.678 48.633c17.64 1.365 35.66-8.964 46.64-22.262"/></svg><span><small>Get it on</small><b>App Store</b></span><i>Coming soon</i></div>
+</div>
+<p class="note">Questions or want a demo? Email <a class="mail" href="mailto:substrackk@gmail.com">substrackk@gmail.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap fin">
+<span>© 2026 Subs Trackk. All rights reserved.</span>
+<nav aria-label="Footer">
+<a href="mailto:substrackk@gmail.com">substrackk@gmail.com</a>
+<a href="https://sites.google.com/view/substrackk-privacy-policy/home" target="_blank" rel="noopener">Privacy Policy</a>
+<a href="https://sites.google.com/view/subs-trackk-terms-condition/home" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+<a class="ig" href="https://www.instagram.com/substrackk/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>@substrackk</a>
+</nav></div></footer>
+<script>
+/* PRICING: to change the price later, edit ONLY the values in this block. */
+var PRICE={offer:'₹999',period:'1 year',original:'₹2,499',monthly:'₹83'};
+document.querySelectorAll('[data-p]').forEach(function(e){var v=PRICE[e.getAttribute('data-p')];if(v)e.textContent=v;});
+</script>
+</body></html>
